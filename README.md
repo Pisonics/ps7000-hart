@@ -1,5 +1,7 @@
 # PS7000 HART integration
 
+English · [中文](README.zh-CN.md)
+
 HART command set, device variable map and status decoding for the **Pisonics
 PS7000** ultrasonic slurry density meter.
 
